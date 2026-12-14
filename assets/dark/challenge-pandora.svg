@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="72" viewBox="0 0 896 72" role="img" aria-label="Pandora">
+<rect width="896" height="72" fill="#0D1117"/>
+<text x="0" y="26" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3" font-weight="600">Pandora</text>
+<text x="140" y="26" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3">Multi-service box where 5 of 30 services matter; split</text>
+<text x="140" y="47" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#E6EDF3">credentials lead to command injection</text>
+<text x="896" y="26" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E6EDF3" text-anchor="end">Workshop · recon</text>
+<line x1="0" y1="71.5" x2="896" y2="71.5" stroke="#21262D" stroke-width="1"/>
+</svg>

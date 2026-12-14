@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="318" viewBox="0 0 896 318" role="img" aria-label="6.0 Capabilities">
+<rect width="896" height="318" fill="#FFFFFF"/>
+<text x="0" y="28" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B8430F">6.0</text>
+<text x="38" y="28" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#16181D" font-weight="600">Capabilities</text>
+<line x1="0" y1="42.5" x2="896" y2="42.5" stroke="#16181D" stroke-width="1"/>
+<g transform="translate(0,58)"><text x="0" y="16" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">FOCUS AREAS</text>
+<line x1="0" y1="28.5" x2="428.0" y2="28.5" stroke="#DADDE2" stroke-width="1"/>
+<text x="468.0" y="16" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">TECHNICAL STACK</text>
+<line x1="468.0" y1="28.5" x2="896" y2="28.5" stroke="#DADDE2" stroke-width="1"/>
+<text x="0" y="53" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#16181D">Malware and PE static analysis</text>
+<line x1="0" y1="66.5" x2="428.0" y2="66.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="0" y="91" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#16181D">Ransomware group tracking</text>
+<line x1="0" y1="104.5" x2="428.0" y2="104.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="0" y="129" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#16181D">IOC development and threat hunting</text>
+<line x1="0" y1="142.5" x2="428.0" y2="142.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="0" y="167" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#16181D">Phishing infrastructure analysis</text>
+<line x1="0" y1="180.5" x2="428.0" y2="180.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="0" y="205" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#16181D">Honeypot and deception systems</text>
+<line x1="0" y1="218.5" x2="428.0" y2="218.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="0" y="243" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#16181D">Vulnerability assessment tooling</text>
+<text x="468.0" y="53" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B616B">Languages</text>
+<text x="572.0" y="53" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#16181D">Python, C++, Java, Bash, PowerShell, SQL</text>
+<line x1="468.0" y1="66.5" x2="896" y2="66.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="468.0" y="91" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B616B">Platforms</text>
+<text x="572.0" y="91" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#16181D">Linux, macOS, Windows Server, Active</text>
+<text x="572.0" y="108" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#16181D">Directory, M365</text>
+<line x1="468.0" y1="121.5" x2="896" y2="121.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="468.0" y="146" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B616B">Infra</text>
+<text x="572.0" y="146" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#16181D">Docker, AWS</text>
+<line x1="468.0" y1="159.5" x2="896" y2="159.5" stroke="#EEF0F2" stroke-width="1"/>
+<text x="468.0" y="184" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B616B">Compliance</text>
+<text x="572.0" y="184" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#16181D">FFIEC, GLBA, NYSDFS, NIST CSF, ISO</text>
+<text x="572.0" y="201" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#16181D">27001/27002</text></g>
+</svg>
