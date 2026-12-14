@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="84" viewBox="0 0 896 84" role="img" aria-label="HTB Master, global #69 · top 1%">
+<rect width="896" height="84" fill="#FFFFFF"/>
+<rect x="0.5" y="0.5" width="895" height="83" fill="#FFFFFF" stroke="#DADDE2"/>
+<line x1="298.6666666666667" y1="0" x2="298.6666666666667" y2="84" stroke="#DADDE2" stroke-width="1"/>
+<line x1="597.3333333333334" y1="0" x2="597.3333333333334" y2="84" stroke="#DADDE2" stroke-width="1"/>
+<text x="18.0" y="30" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">HTB RANK</text>
+<text x="18.0" y="62" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#16181D" font-weight="500">Master</text>
+<text x="316.6666666666667" y="30" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">GLOBAL RANK</text>
+<text x="316.6666666666667" y="62" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#16181D" font-weight="500">#69 · top 1%</text>
+<text x="615.3333333333334" y="30" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">RED TEAM LABS</text>
+<text x="615.3333333333334" y="62" font-family="'IBM Plex Sans', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#16181D" font-weight="500">APTLabs, RastaLabs, Cybernetics, Dante</text>
+</svg>

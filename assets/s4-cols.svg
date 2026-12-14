@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="30" viewBox="0 0 896 30" role="img" aria-label="columns">
+<rect width="896" height="30" fill="#FFFFFF"/>
+<text x="0" y="16" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">CHALLENGE</text>
+<text x="140" y="16" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" letter-spacing="1.5">DESIGN</text>
+<text x="896" y="16" font-family="'IBM Plex Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#5B616B" text-anchor="end" letter-spacing="1.5">EVENT · CATEGORY</text>
+<line x1="0" y1="28.5" x2="896" y2="28.5" stroke="#DADDE2" stroke-width="1"/>
+</svg>
